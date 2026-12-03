@@ -1,0 +1,26 @@
+{
+  "llm": {
+    "provider": "openai",
+    "config": {
+      "model": "deepseek-flash",
+      "openai_base_url": "https://api.deepseek.com",
+      "api_key": "<DeepSeek API Key>",
+      "temperature": 0.1,
+      "max_tokens": 2000
+    }
+  },
+  "embedder": {
+    "provider": "huggingface",
+    "config": {
+      "model": "BAAI/bge-small-zh-v1.5"
+    }
+  },
+  "vector_store": {
+    "provider": "chroma",
+    "config": {
+      "collection_name": "mem0_claude",
+      "path": "db/chroma"
+    }
+  },
+  "history_db_path": "db/history.db"
+}

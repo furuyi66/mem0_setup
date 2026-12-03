@@ -1,0 +1,26 @@
+{
+  "llm": {
+    "provider": "openai",
+    "config": {
+      "model": "glm-5.4",
+      "openai_base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "api_key": "<智谱 API Key>",
+      "temperature": 0.1,
+      "max_tokens": 2000
+    }
+  },
+  "embedder": {
+    "provider": "huggingface",
+    "config": {
+      "model": "BAAI/bge-small-zh-v1.5"
+    }
+  },
+  "vector_store": {
+    "provider": "chroma",
+    "config": {
+      "collection_name": "mem0_claude",
+      "path": "db/chroma"
+    }
+  },
+  "history_db_path": "db/history.db"
+}

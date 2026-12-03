@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# 虚拟环境（windows/.venv）
+.venv/
+
+# 运行时数据：Chroma 向量库 + SQLite 历史
+windows/db/
+
+.idea/
